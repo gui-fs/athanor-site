@@ -18,3 +18,20 @@ a { color: var(--cinnabar); }
 nav { margin: 12px 0 24px; } nav a { margin-right: 16px; }
 hr { border: 0; border-top: 1px solid var(--ink); margin: 32px 0; }
 small { color: var(--ink-dim); }
+/* Bloco de download: selo oficial da Apple sem alteração (exigência das diretrizes de marketing da Apple)
+   e um carimbo de "em breve" para o Android desenhado na linguagem da gravura, não um selo falso do Google Play. */
+.get { margin: 20px 0 8px; padding: 16px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.get-lead { margin: 0 0 12px; }
+.stores { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.badge { display: inline-block; line-height: 0; border-radius: 10px; }
+.badge img { width: 180px; height: 60px; display: block; }
+.badge:focus-visible { outline: 3px solid var(--cinnabar); outline-offset: 3px; }
+.soon { display: inline-flex; flex-direction: column; justify-content: center; height: 60px; padding: 0 16px;
+  border: 2px dashed var(--ink-dim); border-radius: 10px; color: var(--ink-dim); line-height: 1.2; }
+.soon-k { font: 22px/1 "Pirata One", serif; color: var(--ink); }
+.soon-v { font-size: 15px; }
+@media (max-width: 480px) {
+  .sheet { padding: 24px 18px; }
+  h1 { font-size: 44px; }
+  header img { width: 56px; height: 56px; }
+}
